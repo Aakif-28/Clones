@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 220px;
+    background: #f1f3f4;
+    padding: 15px;
+}
+
+.compose-btn {
+    background-color: rgb(127, 198, 222);
+    color: black;
+    padding: 15px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 17px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 15px, 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sidebar i {
+    margin-right: 10px;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar .logo {
+    height: 30px;
+    margin-left: 10px;
+}
+
+.topbar input {
+    margin-left: 20px;
+    padding: 8px;
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+.topbar i {
+    margin-left: 20px;
+    font-size: 20px;
+    cursor: pointer;
+
+}
+
+.emails {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.email {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.email .sender {
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.email .time {
+    margin-left: 20px;
+    color: gray;
+}

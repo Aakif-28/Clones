@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+}
+
+.slack-container {
+    display: flex;
+    width: 100%;
+}
+
+
+.sidebar {
+    width: 70px;
+    background-color: #3f0e40;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.channels {
+    width: 220px;
+    background: #350d36;
+    color: white;
+    padding: 20px;
+}
+
+.channels h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.channels ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.channels ul li {
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #f8f8f8;
+}
+
+.chat-header {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.message {
+    margin-bottom: 12px;
+}
+
+.chat-input {
+    display: flex;
+    padding: 10px;
+    background: white;
+    border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.chat-input button {
+    background: #3f0e40;
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    color: white;
+}
